@@ -1,0 +1,1 @@
+alert("Welcome to Incredible India Tourism Website!");
